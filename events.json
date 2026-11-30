@@ -1,6 +1,6 @@
 {
-  "month": "Novembro",
-  "updated_at": "2026-11-30T01:33:43",
+  "month": "Dezembro",
+  "updated_at": "2026-11-30T01:34:05",
   "events": [
     {
       "id_ingresso": "27122",
@@ -65,7 +65,7 @@
       "weekday": "SEXTA",
       "weekday_full": "Sexta-feira",
       "time": "22:00",
-      "name": "Bye Bye 26: o Último Baile",
+      "name": "Bye Bye 26: O Último Baile",
       "bands": [
         "Candieiro",
         "Ricardo Reis & Juninho",
