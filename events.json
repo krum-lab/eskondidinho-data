@@ -1,26 +1,7 @@
 {
   "month": "Novembro",
-  "updated_at": "2026-11-29T06:00:03",
+  "updated_at": "2026-11-30T01:33:43",
   "events": [
-    {
-      "id_ingresso": "27121",
-      "id_reserva": "27127",
-      "date": "2026-11-20",
-      "day": "20",
-      "weekday": "SEXTA",
-      "weekday_full": "Sexta-feira",
-      "time": "22:00",
-      "name": "Gigantes da Vanera",
-      "bands": [
-        "Os Serranos",
-        "Novos Garotos",
-        "Ricardo & Juninho"
-      ],
-      "bands_text": "Os Serranos • Novos Garotos • Ricardo & Juninho",
-      "promo": "",
-      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/gigantes-da-vanera-os-serranos-novos-garotos-ricardo-juninho__27121/",
-      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2011-gigantes-da-vanera__27127/"
-    },
     {
       "id_ingresso": "27122",
       "id_reserva": "27128",
@@ -75,6 +56,104 @@
       "promo": "",
       "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/sabadao-top-sorriso-lindo-ricardo-juninho-samuka-brasinha__27124/",
       "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2811-sabadao-top__27130/"
+    },
+    {
+      "id_ingresso": "27667",
+      "id_reserva": "27668",
+      "date": "2026-12-04",
+      "day": "04",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "time": "22:00",
+      "name": "Bye Bye 26: o Último Baile",
+      "bands": [
+        "Candieiro",
+        "Ricardo Reis & Juninho",
+        "Samuka …"
+      ],
+      "bands_text": "Candieiro • Ricardo Reis & Juninho • Samuka …",
+      "promo": "ELAS FREE ATÉ 23H",
+      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/bye-bye-26-o-ultimo-baile-candieiro-ricardo-reis-juninho-samuka-brasinha__27667/",
+      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0412-bye-bye-26-o-ultimo-baile__27668/"
+    }
+  ],
+  "avisos": [
+    {
+      "date": "2026-12-05",
+      "day": "05",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "day": "11",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "day": "12",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "day": "18",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "day": "19",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day": "25",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day": "26",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "name": "Estamos em reforma",
+      "bands": [
+        "Convidamos a todos para a reinauguração do Novo Eskondidinho",
+        "Dia 01/01/2027"
+      ]
     }
   ]
 }
