@@ -1,62 +1,7 @@
 {
   "month": "Dezembro",
-  "updated_at": "2026-12-04T18:00:05",
+  "updated_at": "2026-12-04T18:56:30",
   "events": [
-    {
-      "id_ingresso": "27122",
-      "id_reserva": "27128",
-      "date": "2026-11-21",
-      "day": "21",
-      "weekday": "SÁBADO",
-      "weekday_full": "Sábado",
-      "time": "22:00",
-      "name": "Flashback Hidden",
-      "bands": [
-        "Flashback Hidden"
-      ],
-      "bands_text": "Flashback Hidden",
-      "promo": "",
-      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/flashback-hidden__27122/",
-      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2111-flashback-hidden__27128/"
-    },
-    {
-      "id_ingresso": "27123",
-      "id_reserva": "27129",
-      "date": "2026-11-27",
-      "day": "27",
-      "weekday": "SEXTA",
-      "weekday_full": "Sexta-feira",
-      "time": "22:00",
-      "name": "Mega Baile da Sorte",
-      "bands": [
-        "Kamila Ferraz",
-        "To de Novo",
-        "Ricardo & Juninho"
-      ],
-      "bands_text": "Kamila Ferraz • To de Novo • Ricardo & Juninho",
-      "promo": "",
-      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/mega-baile-da-sorte-kamila-ferraz-to-de-novo-ricardo-juninho__27123/",
-      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2711-mega-baile-da-sorte__27129/"
-    },
-    {
-      "id_ingresso": "27124",
-      "id_reserva": "27130",
-      "date": "2026-11-28",
-      "day": "28",
-      "weekday": "SÁBADO",
-      "weekday_full": "Sábado",
-      "time": "22:00",
-      "name": "Sabadão Top",
-      "bands": [
-        "Sorriso Lindo",
-        "Ricardo & Juninho",
-        "Samuka & Brasinha"
-      ],
-      "bands_text": "Sorriso Lindo • Ricardo & Juninho • Samuka & Brasinha",
-      "promo": "",
-      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/sabadao-top-sorriso-lindo-ricardo-juninho-samuka-brasinha__27124/",
-      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2811-sabadao-top__27130/"
-    },
     {
       "id_ingresso": "27667",
       "id_reserva": "27668",
@@ -75,6 +20,46 @@
       "promo": "ELAS FREE ATÉ 23H",
       "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/bye-bye-26-o-ultimo-baile-candieiro-ricardo-reis-juninho-samuka-brasinha__27667/",
       "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0412-bye-bye-26-o-ultimo-baile__27668/"
+    },
+    {
+      "id_ingresso": "27792",
+      "id_reserva": "27794",
+      "date": "2027-01-01",
+      "day": "01",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "time": "22:00",
+      "name": "Primeiro Baile",
+      "bands": [
+        "Chê Lokêdo",
+        "Kamila Ferraz",
+        "Ricardo & Juninho"
+      ],
+      "bands_text": "Chê Lokêdo • Kamila Ferraz • Ricardo & Juninho",
+      "promo": "",
+      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/primeiro-baile-che-lokedo-kamila-ferraz-ricardo-juninho__27792/",
+      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0101-primeiro-baile__27794/"
+    },
+    {
+      "id_ingresso": "27793",
+      "id_reserva": "27795",
+      "date": "2027-01-02",
+      "day": "02",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "time": "19:00",
+      "name": "The Baile Flashback",
+      "bands": [
+        "VJ Farley",
+        "DJ Tatú"
+      ],
+      "bands_text": "VJ Farley • DJ Tatú",
+      "promo": "",
+      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/the-baile-flashback-vj-farley-dj-tatu__27793/",
+      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0201-the-baile-flashback__27795/",
+      "end": "03h",
+      "time_note": "Novo horário",
+      "destaque": "Super sorteio de R$ 6 mil em dinheiro"
     }
   ],
   "avisos": [
