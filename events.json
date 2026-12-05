@@ -1,26 +1,7 @@
 {
   "month": "Janeiro",
-  "updated_at": "2026-12-05T06:00:02",
+  "updated_at": "2026-12-05T07:00:03",
   "events": [
-    {
-      "id_ingresso": "27667",
-      "id_reserva": "27668",
-      "date": "2026-12-04",
-      "day": "04",
-      "weekday": "SEXTA",
-      "weekday_full": "Sexta-feira",
-      "time": "22:00",
-      "name": "Bye Bye 26: O Último Baile",
-      "bands": [
-        "Candieiro",
-        "Ricardo Reis & Juninho",
-        "Samuka & Brasinha"
-      ],
-      "bands_text": "Candieiro • Ricardo Reis & Juninho • Samuka & Brasinha",
-      "promo": "ELAS FREE ATÉ 23H",
-      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/bye-bye-26-o-ultimo-baile-candieiro-ricardo-reis-juninho-samuka-brasinha__27667/",
-      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0412-bye-bye-26-o-ultimo-baile__27668/"
-    },
     {
       "id_ingresso": "27792",
       "id_reserva": "27794",
