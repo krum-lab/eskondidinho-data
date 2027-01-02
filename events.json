@@ -1,6 +1,6 @@
 {
   "month": "Janeiro",
-  "updated_at": "2027-01-02T06:00:03",
+  "updated_at": "2027-01-02T07:00:03",
   "events": [
     {
       "id_ingresso": "27792",
@@ -41,6 +41,44 @@
       "end": "03h",
       "time_note": "Novo horário",
       "destaque": "Super sorteio de R$ 6 mil em dinheiro"
+    },
+    {
+      "id_ingresso": "27124",
+      "id_reserva": "27130",
+      "date": "2027-11-28",
+      "day": "28",
+      "weekday": "SÁBADO",
+      "weekday_full": "Sábado",
+      "time": "22:00",
+      "name": "Sabadão Top",
+      "bands": [
+        "Sorriso Lindo",
+        "Ricardo & Juninho",
+        "Samuka & Brasinha"
+      ],
+      "bands_text": "Sorriso Lindo • Ricardo & Juninho • Samuka & Brasinha",
+      "promo": "",
+      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/sabadao-top-sorriso-lindo-ricardo-juninho-samuka-brasinha__27124/",
+      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-2811-sabadao-top__27130/"
+    },
+    {
+      "id_ingresso": "27667",
+      "id_reserva": "27668",
+      "date": "2027-12-04",
+      "day": "04",
+      "weekday": "SEXTA",
+      "weekday_full": "Sexta-feira",
+      "time": "22:00",
+      "name": "Bye Bye 26: O Último Baile",
+      "bands": [
+        "Candieiro",
+        "Ricardo Reis & Juninho",
+        "Samuka & Brasinha"
+      ],
+      "bands_text": "Candieiro • Ricardo Reis & Juninho • Samuka & Brasinha",
+      "promo": "ELAS FREE ATÉ 23H",
+      "link_ingresso": "https://eskondidinhoeventos.pagtickets.com.br/bye-bye-26-o-ultimo-baile-candieiro-ricardo-reis-juninho-samuka-brasinha__27667/",
+      "link_reserva": "https://eskondidinhoeventos.pagtickets.com.br/reservas-0412-bye-bye-26-o-ultimo-baile__27668/"
     }
   ],
   "avisos": []
